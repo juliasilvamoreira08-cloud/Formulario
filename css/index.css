@@ -88,6 +88,30 @@ h2{
     gap: 12px;
 }
 
+.btn-cancelar{
+    padding: 10px 20px;
+    border: 1px solid #E43A12;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    color: #E43A12;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-enviar{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #E43A12;
+    color: #FFFFFF;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-enviar:hover{
+    background-color: #F3541C;
+}
+
 .banner-area{
     width: 50%;
     background-color: #2135A6;
