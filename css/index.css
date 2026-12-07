@@ -16,6 +16,17 @@
     width: 50%;
     padding: 40px 60px;
     background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form-area h1,
+.form-area .subtitulo,
+.form-area h2,
+.form-area form{
+    width: 100%;
+    max-width: 528px;
 }
 
 h1{
@@ -54,6 +65,7 @@ h2{
 
 .campo input,
 .campo select{
+    height: 48px;
     padding: 10px 12px;
     border: 1px solid #D6D3D1;
     border-radius: 6px;
